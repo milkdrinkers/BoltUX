@@ -10,6 +10,7 @@ import io.github.milkdrinkers.boltux.packets.GlowingBlock;
 import io.github.milkdrinkers.boltux.packets.GlowingEntity;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
+import org.bukkit.Tag;
 import org.bukkit.block.Block;
 import org.bukkit.block.BlockFace;
 import org.bukkit.block.data.Bisected;
@@ -125,7 +126,7 @@ public final class LockUseListener implements Listener {
         lockItem.setAmount(lockItem.getAmount() - 1);
 
         Block protectionBlock = block;
-        if (MaterialTags.DOORS.isTagged(block.getType())) {
+        if (Tag.DOORS.isTagged(block.getType())) {
             Door door = (Door) block.getBlockData();
             if (door.getHalf().equals(Bisected.Half.TOP)) {
                 protectionBlock = block.getRelative(BlockFace.DOWN);

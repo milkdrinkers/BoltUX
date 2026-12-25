@@ -12,6 +12,7 @@ import net.kyori.adventure.text.format.NamedTextColor;
 import org.bukkit.Bukkit;
 import org.bukkit.Location;
 import org.bukkit.Material;
+import org.bukkit.Tag;
 import org.bukkit.block.Block;
 import org.bukkit.block.Chest;
 import org.bukkit.block.data.Bisected;
@@ -44,7 +45,7 @@ public final class GlowingBlock {
         List<Location> entityLocations = new ArrayList<>();
         entityLocations.add(block.getLocation().add(0.5, 0.0, 0.5));
 
-        if (MaterialTags.DOORS.isTagged(block.getType())) {
+        if (Tag.DOORS.isTagged(block.getType())) {
             Door door = (Door) block.getBlockData();
             if (door.getHalf().equals(Bisected.Half.TOP)) {
                 entityLocations.add(block.getLocation().add(0.0, -1.0, 0.0).add(0.5, 0.0, 0.5));

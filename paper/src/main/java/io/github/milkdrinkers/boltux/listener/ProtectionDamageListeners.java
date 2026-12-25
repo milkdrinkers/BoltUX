@@ -11,6 +11,7 @@ import io.github.milkdrinkers.boltux.utility.BlockUtil;
 import io.papermc.paper.event.player.PrePlayerAttackEntityEvent;
 import net.kyori.adventure.text.format.NamedTextColor;
 import org.bukkit.Material;
+import org.bukkit.Tag;
 import org.bukkit.block.Block;
 import org.bukkit.block.BlockFace;
 import org.bukkit.entity.Entity;
@@ -64,12 +65,12 @@ public final class ProtectionDamageListeners implements Listener {
         final Material material = block.getType();
         BlockProtection protection = boltPlugin.loadProtection(block);
         if (protection == null) {
-            if (MaterialTags.DOORS.isTagged(material)) {
+            if (Tag.DOORS.isTagged(material)) {
                 protection = boltPlugin.loadProtection(block.getRelative(BlockFace.DOWN));
                 if (protection == null) {
                     return;
                 }
-            } else if (material.equals(Material.CHEST) || material.equals(Material.TRAPPED_CHEST)) {
+            } else if (material.equals(Material.CHEST) || material.equals(Material.TRAPPED_CHEST) || Tag.COPPER_CHESTS.isTagged(material)) {
                 protection = boltPlugin.loadProtection(BlockUtil.getConnectedDoubleChest(block));
                 if (protection == null) {
                     return;

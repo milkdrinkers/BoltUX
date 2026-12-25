@@ -12,6 +12,7 @@ import io.github.milkdrinkers.boltux.packets.GlowingEntity;
 import io.github.milkdrinkers.boltux.utility.BlockUtil;
 import net.kyori.adventure.text.format.NamedTextColor;
 import org.bukkit.Material;
+import org.bukkit.Tag;
 import org.bukkit.block.Block;
 import org.bukkit.block.BlockFace;
 import org.bukkit.entity.Entity;
@@ -65,7 +66,7 @@ public final class ProtectionInteractListeners implements Listener {
         final Material material = block.getType();
         BlockProtection protection = boltPlugin.loadProtection(block);
         if (protection == null) {
-            if (MaterialTags.DOORS.isTagged(material)) {
+            if (Tag.DOORS.isTagged(material)) {
                 protection = boltPlugin.loadProtection(block.getRelative(BlockFace.DOWN));
                 if (protection == null) {
                     return;
