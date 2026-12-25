@@ -70,6 +70,7 @@ tasks {
         reloc("io.leangen.geantyref", "geantyref")
         reloc("org.yaml", "yaml")
         reloc("org.spongepowered", "spongepowered")
+        reloc("org.geysermc", "geysermc")
         reloc("com.google.gson", "google.gson")
 
         mergeServiceFiles()

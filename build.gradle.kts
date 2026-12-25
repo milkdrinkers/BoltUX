@@ -50,7 +50,11 @@ subprojects {
             }
         }
 
-        maven("https://repo.opencollab.dev/maven-snapshots/") // Configurate (GeyserMC fork)
+        maven("https://repo.opencollab.dev/maven-releases") { // Configurate (GeyserMC fork)
+            content {
+                includeGroup("org.geysermc.configurate")
+            }
+        }
     }
 
     dependencies {

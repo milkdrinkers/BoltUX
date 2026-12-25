@@ -5,6 +5,8 @@ import io.github.milkdrinkers.boltux.config.exception.ConfigValidationException;
 import io.github.milkdrinkers.boltux.config.typeserializer.BigDecimalSerializer;
 import io.github.milkdrinkers.boltux.config.typeserializer.DurationSerializer;
 import io.github.milkdrinkers.boltux.config.typeserializer.LowercaseEnumSerializer;
+import org.geysermc.configurate.yaml.NodeStyle;
+import org.geysermc.configurate.yaml.YamlConfigurationLoader;
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -15,8 +17,6 @@ import org.spongepowered.configurate.ConfigurateException;
 import org.spongepowered.configurate.interfaces.InterfaceDefaultOptions;
 import org.spongepowered.configurate.serialize.TypeSerializerCollection;
 import org.spongepowered.configurate.transformation.ConfigurationTransformation;
-import org.spongepowered.configurate.yaml.NodeStyle;
-import org.spongepowered.configurate.yaml.YamlConfigurationLoader;
 
 import java.io.File;
 import java.io.IOException;
