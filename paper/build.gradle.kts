@@ -49,6 +49,11 @@ tasks {
     shadowJar {
         archiveClassifier.set("")
 
+        dependencies {
+            exclude(dependency("org.slf4j:slf4j-api:.*"))
+            exclude(dependency("com.google.errorprone:error_prone_annotations:.*"))
+        }
+
         // Shadow classes
         fun reloc(originPkg: String, targetPkg: String) = relocate(originPkg, "${project.relocationPackage}.${targetPkg}")
 
