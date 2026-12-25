@@ -149,7 +149,7 @@ paper { // Options: https://docs.eldoria.de/pluginyml/paper/
     foliaSupported = false
 
     // Dependencies
-    hasOpenClassloader = true
+    hasOpenClassloader = false
     bootstrapDependencies {}
     serverDependencies {
         register("Bolt") {
