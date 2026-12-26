@@ -161,7 +161,7 @@ paper { // Options: https://docs.eldoria.de/pluginyml/paper/
             load = PaperPluginDescription.RelativeLoadOrder.BEFORE
             required = false
         }
-        register("PacketEvents") {
+        register("packetevents") {
             load = PaperPluginDescription.RelativeLoadOrder.BEFORE
             required = false
         }
